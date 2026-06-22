@@ -1,0 +1,76 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+node_modules/
+dist/
+.vite/
+
+# Build output
+frontend/dist/
+frontend/.vite/
+
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+!.env.example      # keep the example file committed
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+# Don't ignore docker-compose.yml — that's part of the project
+# Ignore local override files
+docker-compose.override.yml
+
+# ── Database ──────────────────────────────────────────────────────────────────
+*.sql.bak
+pgdata/
+
+# ── Data files ────────────────────────────────────────────────────────────────
+# Large CSVs should not be committed — store in cloud storage or provide a download script
+# Comment this out if your dataset is small enough to commit
+# data/*.csv
+
+# ── OS & Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Benchmark / temp output ───────────────────────────────────────────────────
+benchmark_results/
+*.json.tmp

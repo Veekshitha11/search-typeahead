@@ -1,0 +1,34 @@
+/* Reset & base */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+  --bg:         #08090d;
+  --surface:    #111318;
+  --surface2:   #181b22;
+  --border:     #242836;
+  --accent:     #6d7fff;
+  --accent-dim: #1e2352;
+  --accent-glow: rgba(109, 127, 255, 0.15);
+  --text:       #dde3f0;
+  --text-dim:   #8892aa;
+  --muted:      #525c78;
+  --green:      #3eeea3;
+  --green-dim:  rgba(62, 238, 163, 0.12);
+  --red:        #ff6b6b;
+  --yellow:     #ffc147;
+  --mono:       "JetBrains Mono", ui-monospace, monospace;
+  font-size: 15px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 16px 80px;
+}
